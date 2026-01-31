@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-Day: The Normandy Landings - June 6, 1944</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unsplash.com/photos/a-large-concrete-structure-in-the-water-gTXs2vUkBcE" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>D-DAY</h1>
+                <span>June 6, 1944, Normandy, France</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#beaches">Beaches</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#heroes">Heroes</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Operation Overlord</h1>
+                <p class="hero-subtitle">The Allied invasion of Nazi-occupied Western Europe</p>
+                <button class="cta-button" onclick="scrollToSection('overview')">
+                    <a href="https://en.wikipedia.org/wiki/Normandy_landings" target="_blank" class="btn"> Learn More
+                </button>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Overview Section -->
+        <section id="overview" class="overview">
+            <div class="container">
+                <h2>The Turning Point of World War II</h2>
+                <div class="overview-grid">
+                    <div class="overview-text">
+                        <p>On June 6, 1944, Allied forces launched the largest seaborne invasion in history. Over 150,000 troops from the United States, Britain, Canada, and other Allied nations stormed the beaches of Normandy, France, marking the beginning of the end for Nazi Germany.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h3>156,000</h3>
+                                <p>Allied troops landed</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>5,000</h3>
+                                <p>Ships in the fleet</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>13,000</h3>
+                                <p>Aircraft supported</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="overview-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600" alt="D-Day landing craft" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beaches Section -->
+        <section id="beaches" class="beaches">
+            <div class="container">
+                <h2>The Five Landing Beaches</h2>
+                <div class="beach-cards">
+                    <div class="beach-card" data-beach="utah">
+                        <h3>Utah Beach</h3>
+                        <p>4th Infantry Division (US)</p>
+                        <div class="casualties">Casualties: 197</div>
+                    </div>
+                    <div class="beach-card" data-beach="omaha">
+                        <h3>Omaha Beach</h3>
+                        <p>1st & 29th Infantry Divisions (US)</p>
+                        <div class="casualties">Casualties: 2,400</div>
+                    </div>
+                    <div class="beach-card" data-beach="gold">
+                        <h3>Gold Beach</h3>
+                        <p>50th Infantry Division (UK)</p>
+                        <div class="casualties">Casualties: 413</div>
+                    </div>
+                    <div class="beach-card" data-beach="juno">
+                        <h3>Juno Beach</h3>
+                        <p>3rd Canadian Infantry Division</p>
+                        <div class="casualties">Casualties: 946</div>
+                    </div>
+                    <div class="beach-card" data-beach="sword">
+                        <h3>Sword Beach</h3>
+                        <p>3rd Infantry Division (UK)</p>
+                        <div class="casualties">Casualties: 630</div>
+                    </div>
+                </div>
+                <div id="beach-details" class="beach-details"></div>
+                <!-- BUTTON ADDED HERE -->
+        <div class="heroes-button">
+            <a href="https://www.britannica.com/story/estimated-battle-casualties-during-and-after-the-normandy-invasion-june-august-1944"
+               target="_blank"
+               class="heroes-btn">
+               Learn All Casualties
+            </a>
+        </div>
+
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="timeline-section">
+            <div class="container">
+                <h2>Timeline of Events</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-time">00:15</div>
+                        <div class="timeline-content">
+                            <h4>Airborne Drops Begin</h4>
+                            <p>Paratroopers from the 82nd and 101st Airborne Divisions drop behind enemy lines.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">05:30</div>
+                        <div class="timeline-content">
+                            <h4>Naval Bombardment</h4>
+                            <p>Allied warships begin massive bombardment of German coastal defenses.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">06:30</div>
+                        <div class="timeline-content">
+                            <h4>First Wave Lands</h4>
+                            <p>First wave of infantry lands on Utah and Omaha beaches under heavy fire.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">07:25</div>
+                        <div class="timeline-content">
+                            <h4>British Beaches</h4>
+                            <p>British and Canadian forces land on Gold, Juno, and Sword beaches.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">12:00</div>
+                        <div class="timeline-content">
+                            <h4>Beachheads Secured</h4>
+                            <p>Allied forces establish secure beachheads and begin advancing inland.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heroes Section -->
+        <section id="heroes" class="heroes">
+            <div class="container">
+                <h2>Heroes of D-Day</h2>
+                <div class="heroes-grid">
+                    <div class="hero-card">
+                        <h4>General Dwight D. Eisenhower</h4>
+                        <p>Supreme Allied Commander who planned and executed Operation Overlord.</p>
+                    </div>
+                    <div class="hero-card">
+                        <h4>Colonel James Earl Rudder</h4>
+                        <p>Led the 2nd Ranger Battalion in the assault on Pointe du Hoc.</p>
+                    </div>
+                    <div class="hero-card">
+                        <h4>Brigadier General Theodore Roosevelt Jr.</h4>
+                        <p>Oldest man to land on D-Day, led troops at Utah Beach at age 56.</p>
+                    </div>
+                    <div class="hero-card">
+                        <h4>Flight Sergeant Joan Mortimer</h4>
+                        <p>RAF meteorologist whose weather forecast influenced the timing of D-Day.</p>
+                    </div>
+                    <div class="hero-card">
+                    <h4>Pvt. Carlton W. Barrett</h4>
+                    <p>Repeatedly braved enemy fire to rescue wounded soldiers.</p>
+                    </div>
+                    <div class="hero-card">
+                        <h4>1st Lt. Jimmie W. Monteith Jr</h4>
+                        <div>
+                        <p>Led his landing craft through intense fire on Omaha Beach.</p>
+                        </div>
+                </div class="hero hero-card">
+                </div>
+
+        <!-- BUTTON ADDED HERE -->
+        <div class="heroes-button">
+            <a href="https://www.war.gov/News/Feature-Stories/Story/Article/3418217/honoring-d-day-heroes/"
+               target="_blank"
+               class="heroes-btn">
+               View More Heroes
+            </a>
+        </div>
+                </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 D-Day Memorial Website. Created to honor the heroes of June 6, 1944.</p>
+            <p>Lest we forget their sacrifice for freedom.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
